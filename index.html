@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table Generator</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Multiplication Table Generator</h1>
+        <p style="margin-bottom: 20px; color: #666;">Enter a number to generate multiplication tables</p>
+        <input type="number" id="numberInput" placeholder="Enter a number" min="1">
+        <button onclick="generateTable()">Generate Table</button>
+    </div>
+
+    <!-- Popup Box -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-box">
+            <button class="close-btn" onclick="closePopup()">&times;</button>
+            <h2 style="color: #667eea; margin-bottom: 20px;">Multiplication Tables</h2>
+            <div id="tablesContainer"></div>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
